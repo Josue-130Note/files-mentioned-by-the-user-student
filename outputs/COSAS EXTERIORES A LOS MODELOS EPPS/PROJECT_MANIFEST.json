@@ -1,0 +1,23 @@
+{
+  "project_type": "blender_modeling_project",
+  "project_id": "casco-safari-clase-e",
+  "display_name": "Casco de protección personal Safari Clase E",
+  "suite_mode": "LOCAL_DEVELOPMENT_WRITABLE",
+  "blender": {
+    "executable": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe",
+    "version": "5.2.0 LTS",
+    "connected": true
+  },
+  "blend_file": "casco_safari_clase_e_v2_hueco_fusionado.blend",
+  "parametric_script": "casco_safari_clase_e_v2.py",
+  "specifications": "MODEL_SPECIFICATIONS.md",
+  "inventory": "model_inventory.json",
+  "photos_processed": false,
+  "reference_photos_used": 6,
+  "main_mesh": "Carcasa_hueca_unificada_una_malla",
+  "shell_hollow": true,
+  "shell_continuous": true,
+  "logo_visible": true,
+  "wear_finish": "HDPE amarillo con suciedad y raspones",
+  "remote_changes": false
+}

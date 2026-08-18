@@ -1,0 +1,74 @@
+{
+  "status": "INSTALLED_WITH_WARNINGS",
+  "warnings": [
+    "Optional and heavy 3D tools were intentionally skipped.",
+    "The canonical PowerShell installer could not be invoked as a file because the existing ExecutionPolicy blocks scripts; it was not changed. Dry-run passed and the canonical Python bootstrap completed directly."
+  ],
+  "windows": {"product_label": "Windows 10 Pro", "display_version": "25H2", "build": "10.0.26200.8875", "suite_doctor_release": "11", "architecture": "x64"},
+  "user_profile": "C:\\Users\\Usuario",
+  "github": {"user": "Josue-130Note", "host": "github.com", "auth_verified": true, "repository_access": "READ"},
+  "repository": {
+    "name": "luischidalgo-educacion/automated-3d-asset-suite-student",
+    "private": true,
+    "origin": "https://github.com/luischidalgo-educacion/automated-3d-asset-suite-student.git",
+    "required_tag": "v1.0.1-student",
+    "active_tag": "v1.0.1-student",
+    "head": "03d7b0853c779abb54ffe46e3d55836bfd898258",
+    "cloned": true,
+    "remote_modified": false,
+    "push_url": "DISABLED://push-disabled"
+  },
+  "paths": {
+    "student_root": "C:\\Users\\Usuario\\Documents\\Automated3D-Student",
+    "suite": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\suite",
+    "workspace": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\workspace",
+    "reports": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\reports",
+    "backups": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\backups",
+    "packages": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\packages"
+  },
+  "tools": {
+    "git": {"version": "2.53.0.windows.3", "source": "bundled runtime", "result": "present"},
+    "github_cli": {"version": "2.97.0", "source": "winget GitHub.cli", "result": "installed"},
+    "python": {"version": "3.12.10", "source": "winget Python.Python.3.12", "result": "installed"},
+    "uv": {"version": "0.12.0", "source": "winget astral-sh.uv", "result": "installed"},
+    "node": {"version": "24.19.0", "source": "winget OpenJS.NodeJS.LTS", "result": "installed"},
+    "blender": {"version": "5.2.0 LTS", "path": "C:\\Program Files\\Blender Foundation\\Blender 5.2\\blender.exe", "result": "connected_local_development"}
+  },
+  "validation": {
+    "sha256_entries": 93,
+    "sha256_passed_before_local_changes": 93,
+    "checksum_contract": "invalidated_by_local_development_changes",
+    "gitattributes": "PASS",
+    "secret_matches": 0,
+    "administrative_email_matches": 0,
+    "teacher_path_matches": 0,
+    "installer_dry_run": "PASS",
+    "installer_state": "PASS",
+    "workspace_bootstrap": "PASS",
+    "workspace_identity": "PASS",
+    "interface_doctor": "PASS",
+    "suite_doctor": "PASS_WITH_WARNINGS",
+    "photo_preflight": {"status": "BLOCKED", "accepted_photos": 0, "minimum_photos": 24, "traceback": false},
+    "launcher_help": "PASS",
+    "suite_read_only": false,
+    "suite_mode": "LOCAL_DEVELOPMENT_WRITABLE",
+    "suite_writable_files": 125,
+    "blender_connection": "PASS",
+    "tree_changed": true,
+    "content_tree_sha256_before": "214e8ea4cbb4864a14ba4365a6f04925b5408f1e382de19dac58ca760e1c55b7",
+    "content_tree_sha256_after": "170a26bf8d1027011ab6a8ee04b0b9b89eda582962240c33addb10f1cc97dd16",
+    "heavy_tools_executed": false,
+    "photos_processed": false,
+    "paid_services_activated": false,
+    "remote_modified": false
+  },
+  "workspace": {
+    "root": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\workspace",
+    "mode": "separate_write",
+    "identity_status": "LOCKED",
+    "fail_closed": true,
+    "suite_denied_for_writes": true,
+    "validation_project": "validation-preflight\\asset3d_project\\student-installation-no-photos"
+  },
+  "rollback": "No remote or versioned files changed. Retain backups and use official repair/uninstall scripts if required; do not delete workspace."
+}

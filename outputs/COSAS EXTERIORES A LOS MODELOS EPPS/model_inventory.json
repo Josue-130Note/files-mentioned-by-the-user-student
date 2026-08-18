@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "blend_file": "C:\\Users\\Usuario\\Documents\\Automated3D-Student\\workspace\\casco-safari-clase-e\\casco_safari_clase_e_v2_hueco_fusionado.blend",
+  "blender_version": "5.2.0 LTS",
+  "scene_objects": 14,
+  "mesh_objects": [
+    {
+      "name": "Carcasa_hueca_unificada_una_malla",
+      "vertices": 8793,
+      "polygons": 8066,
+      "dimensions_m": [
+        0.272,
+        0.318,
+        0.165006
+      ],
+      "materials": [
+        "HDPE_amarillo_desgastado"
+      ]
+    }
+  ],
+  "photos_processed": false
+}
